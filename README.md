@@ -14,7 +14,7 @@ The program writes exactly this text to `/output/entry.txt` (233 characters, two
 
 ## Why this call
 
-Grounded in live prices polled from CoinGecko on 5 Dec 2026 ~09:52 WIB, minutes before the build: SOL $55.29 (−18.6% in 24h, 24h low $53.49, high $68.87), BTC $43,507 (−16.1%). Entry 1's $68–$70 call is dead — it sits above the 24h high and far above the $63.20 close it needed. This entry 2 instead reads the crash for what it is: a market-wide flush that already printed its low at $53.49 and bounced, so the sharp call is a tight $58–$60 oversold bounce with a checkable invalidation below the $53 low — not a repeat of the old range, and not panic-chasing the flush lower.
+Grounded in live prices polled from CoinGecko on 5 Dec 2026 09:45–09:49 WIB, minutes before the build: SOL $55.29–$55.76 (−18.6% to −18.0% in 24h, 24h low $53.49, high $68.87), BTC $43,507 (−16.1%). Entry 1's $68–$70 call is dead — it sits above the 24h high and far above the $63.20 close it needed. This entry 2 instead reads the crash for what it is: a market-wide flush that already printed its low at $53.49 and bounced, so the sharp call is a tight $58–$60 oversold bounce with a checkable invalidation below the $53 low — not a repeat of the old range, and not panic-chasing the flush lower.
 
 ## Run it
 
